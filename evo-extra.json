@@ -1,0 +1,8 @@
+{
+  "name": "ManagerColors",
+  "type": "plugin",
+  "name_in_evo": "ManagerColors",
+  "category": "Manager",
+  "description": "Customize EVO Default Manager theme colors",
+  "author": "Nicola Lambathakis"
+}
